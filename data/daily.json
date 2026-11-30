@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-11-29T17:24:15.299Z",
-  "fetchedAtLocal": "2026/11/30 01:24:15",
+  "fetchedAt": "2026-11-30T13:02:38.337Z",
+  "fetchedAtLocal": "2026/11/30 21:02:38",
   "source": "电商营销备战-日报追踪表",
   "sourceUrl": "https://alidocs.dingtalk.com/i/nodes/OG9lyrgJPzYDzl1ESvXRdpEYWzN67Mw4",
   "baseId": "OG9lyrgJPzYDzl1ESvXRdpEYWzN67Mw4",
@@ -11,9 +11,9 @@
   "dropEmptyRows": true,
   "tableCount": 10,
   "okTables": 4,
-  "totalRows": 3047,
+  "totalRows": 3049,
   "rawRowsTotal": 24305,
-  "droppedEmptyRowsTotal": 21258,
+  "droppedEmptyRowsTotal": 21256,
   "truncatedTables": [],
   "emptyTables": [
     {
@@ -158,9 +158,9 @@
       "group": "分店铺",
       "tableId": "lb3j254h8wqiur8qchavd",
       "fieldCount": 19,
-      "rowCount": 1355,
+      "rowCount": 1357,
       "rawRows": 3409,
-      "droppedEmptyRows": 2054,
+      "droppedEmptyRows": 2052,
       "truncated": false,
       "pagesFetched": 35,
       "columns": [
@@ -11935,6 +11935,23 @@
           "店铺名": "淘宝-梦之豪台球用品"
         },
         {
+          "推广费": "0",
+          "UV": "57",
+          "加购数": "3",
+          "客单价": "0",
+          "全店GMV": "0",
+          "订单量": "0",
+          "星期": "日",
+          "ROI": "0",
+          "退货率": "0",
+          "促销节点": "双12蓄力",
+          "平台": "京东",
+          "日期": "11/29",
+          "转化率": "0",
+          "加购率": "0.0536",
+          "店铺名": "京东-万世康伦官方旗舰店"
+        },
+        {
           "推广费": "281.18",
           "UV": "700",
           "加购数": "34",
@@ -12968,6 +12985,23 @@
           "星期": "日",
           "ROI": "0",
           "店铺名": "抖店-康伦-梦之豪台球个体店"
+        },
+        {
+          "推广费": "63.69",
+          "UV": "57",
+          "加购数": "2",
+          "客单价": "0",
+          "全店GMV": "0",
+          "订单量": "0",
+          "星期": "六",
+          "ROI": "0",
+          "退货率": "0",
+          "促销节点": "双12蓄力",
+          "平台": "京东",
+          "日期": "11/28",
+          "转化率": "0",
+          "加购率": "0.0333",
+          "店铺名": "京东-万世康伦官方旗舰店"
         },
         {
           "推广费": "448.96",
