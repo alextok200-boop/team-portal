@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-08T14:00:09.359Z",
-  "fetchedAtLocal": "2026/12/8 22:00:09",
+  "fetchedAt": "2026-12-08T21:05:29.577Z",
+  "fetchedAtLocal": "2026/12/9 05:05:29",
   "source": "电商营销备战-日报追踪表",
   "sourceUrl": "https://alidocs.dingtalk.com/i/nodes/OG9lyrgJPzYDzl1ESvXRdpEYWzN67Mw4",
   "baseId": "OG9lyrgJPzYDzl1ESvXRdpEYWzN67Mw4",
@@ -12,8 +12,8 @@
   "tableCount": 10,
   "okTables": 4,
   "totalRows": 3049,
-  "rawRowsTotal": 16205,
-  "droppedEmptyRowsTotal": 13156,
+  "rawRowsTotal": 24305,
+  "droppedEmptyRowsTotal": 21256,
   "truncatedTables": [],
   "emptyTables": [
     {
@@ -25,6 +25,14 @@
       "name": "3.投放日报"
     },
     {
+      "key": "content",
+      "name": "4.内容达人日报"
+    },
+    {
+      "key": "traffic",
+      "name": "5.流量竞品日报"
+    },
+    {
       "key": "supply",
       "name": "6.供应链客服日报"
     },
@@ -33,19 +41,8 @@
       "name": "7.团队战力评估"
     }
   ],
-  "complete": false,
-  "failedTables": [
-    {
-      "key": "content",
-      "name": "4.内容达人日报",
-      "error": "POST https://api.dingtalk.com/v1.0/notable/bases/OG9lyrgJPzYDzl1ESvXRdpEYWzN67Mw4/sheets/6z8rcxay1hhhv4xmbbc89/records/list?operatorId=rXIYZJsjpuXqXpVAZ1Fo7wiEiE -> HTTP 403: {\"code\":\"Forbidden.AccessDenied.QpsLimitForApi\",\"requestid\":\"01A255F4-4272-7F56-9F0A-D08F5268FA39\",\"message\":\"当前所有钉钉应用调用该接口次数过多，超出了该接口承受的最大qps，请求被暂时限制了，建议错开整点时刻调用该接口, apiPath(notable_1.0#ListRecords), 从 2026-12-08 22:00:00 到 2026-12-08 22:00:00 请求总次数超过 200 次, 限制将在 2026-12-08 22:00:01 结束.\"}"
-    },
-    {
-      "key": "traffic",
-      "name": "5.流量竞品日报",
-      "error": "POST https://api.dingtalk.com/v1.0/notable/bases/OG9lyrgJPzYDzl1ESvXRdpEYWzN67Mw4/sheets/56p4no5umzcmokaaefh63/records/list?operatorId=rXIYZJsjpuXqXpVAZ1Fo7wiEiE -> HTTP 403: {\"code\":\"Forbidden.AccessDenied.QpsLimitForApi\",\"requestid\":\"01A255F4-49F9-7372-B5BB-DCF5E915C616\",\"message\":\"当前所有钉钉应用调用该接口次数过多，超出了该接口承受的最大qps，请求被暂时限制了，建议错开整点时刻调用该接口, apiPath(notable_1.0#ListRecords), 从 2026-12-08 22:00:02 到 2026-12-08 22:00:02 请求总次数超过 200 次, 限制将在 2026-12-08 22:00:03 结束.\"}"
-    }
-  ],
+  "complete": true,
+  "failedTables": [],
   "ownerJoin": {
     "column": "负责人",
     "from": "11.店铺负责人（jLVFycP）",
@@ -47933,28 +47930,68 @@
       "name": "4.内容达人日报",
       "group": "内容",
       "tableId": "6z8rcxay1hhhv4xmbbc89",
-      "fieldCount": 0,
+      "fieldCount": 19,
       "rowCount": 0,
-      "rawRows": 0,
-      "droppedEmptyRows": 0,
+      "rawRows": 7938,
+      "droppedEmptyRows": 7938,
       "truncated": false,
-      "columns": [],
-      "rows": [],
-      "error": "POST https://api.dingtalk.com/v1.0/notable/bases/OG9lyrgJPzYDzl1ESvXRdpEYWzN67Mw4/sheets/6z8rcxay1hhhv4xmbbc89/records/list?operatorId=rXIYZJsjpuXqXpVAZ1Fo7wiEiE -> HTTP 403: {\"code\":\"Forbidden.AccessDenied.QpsLimitForApi\",\"requestid\":\"01A255F4-4272-7F56-9F0A-D08F5268FA39\",\"message\":\"当前所有钉钉应用调用该接口次数过多，超出了该接口承受的最大qps，请求被暂时限制了，建议错开整点时刻调用该接口, apiPath(notable_1.0#ListRecords), 从 2026-12-08 22:00:00 到 2026-12-08 22:00:00 请求总次数超过 200 次, 限制将在 2026-12-08 22:00:01 结束.\"}"
+      "pagesFetched": 80,
+      "columns": [
+        "备注",
+        "促销节点",
+        "日期",
+        "星期",
+        "笔记数",
+        "互动",
+        "图文总曝光",
+        "店播新增粉丝",
+        "达人视频发布数",
+        "UGC总播放",
+        "达人视频总互动",
+        "达人视频总播放",
+        "UGC发布数",
+        "店播时长(h)",
+        "店播场观",
+        "品牌自产视频数",
+        "店播GMV",
+        "品牌搜索量",
+        "店铺"
+      ],
+      "rows": []
     },
     {
       "key": "traffic",
       "name": "5.流量竞品日报",
       "group": "流量",
       "tableId": "56p4no5umzcmokaaefh63",
-      "fieldCount": 0,
+      "fieldCount": 19,
       "rowCount": 0,
-      "rawRows": 0,
-      "droppedEmptyRows": 0,
+      "rawRows": 162,
+      "droppedEmptyRows": 162,
       "truncated": false,
-      "columns": [],
-      "rows": [],
-      "error": "POST https://api.dingtalk.com/v1.0/notable/bases/OG9lyrgJPzYDzl1ESvXRdpEYWzN67Mw4/sheets/56p4no5umzcmokaaefh63/records/list?operatorId=rXIYZJsjpuXqXpVAZ1Fo7wiEiE -> HTTP 403: {\"code\":\"Forbidden.AccessDenied.QpsLimitForApi\",\"requestid\":\"01A255F4-49F9-7372-B5BB-DCF5E915C616\",\"message\":\"当前所有钉钉应用调用该接口次数过多，超出了该接口承受的最大qps，请求被暂时限制了，建议错开整点时刻调用该接口, apiPath(notable_1.0#ListRecords), 从 2026-12-08 22:00:02 到 2026-12-08 22:00:02 请求总次数超过 200 次, 限制将在 2026-12-08 22:00:03 结束.\"}"
+      "pagesFetched": 2,
+      "columns": [
+        "当日预警(红/黄/绿)",
+        "应对动作",
+        "促销节点",
+        "竞品B活动",
+        "星期",
+        "竞品A价格变化",
+        "平台",
+        "竞品C活动",
+        "竞品A活动",
+        "竞品C价格变化",
+        "日期",
+        "竞品B价格变化",
+        "推荐流量占比",
+        "付费流量占比",
+        "搜索流量占比",
+        "核心词台球杆排名",
+        "核心词大头杆排名",
+        "品牌词搜索排名",
+        "DSR评分(最低)"
+      ],
+      "rows": []
     },
     {
       "key": "supply",
